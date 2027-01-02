@@ -107,3 +107,5 @@ Email: [massundafjnr@tpu.ru](mailto:massundafjnr@tpu.ru)
 ## 10. Ссылка к методичке
 Ссылка: [Открыть Интерактивную методичку](https://interactivemetodichka01-rev020127.streamlit.app/)
 
+https://interactivemetodichka01-rev020127.streamlit.app/
+
