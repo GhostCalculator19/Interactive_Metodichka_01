@@ -109,3 +109,5 @@ Email: [massundafjnr@tpu.ru](mailto:massundafjnr@tpu.ru)
 
 https://interactivemetodichka01-rev020127.streamlit.app/
 
+[!IMPORTANT]
+> **Примечание для Google Chrome:** если при переходе с GitHub страница открылась на белом фоне без оформления, просто нажмите на адресную строку браузера и нажмите **Enter**.
