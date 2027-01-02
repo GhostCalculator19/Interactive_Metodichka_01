@@ -1,6 +1,6 @@
-pip install streamlit-option-menu
-pip install streamlit
-pip install plotly
-pip install numpy 
-pip install pandas 
-pip install matplotlib 
+streamlit-option-menu
+streamlit
+plotly
+numpy 
+pandas 
+matplotlib 
